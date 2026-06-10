@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --gold:   #9A7D3A;
+  --gold-l: #F5EDD6;
+  --gold-d: #6B5828;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: #FAFAF8;
+  color: #1a1a1a;
+}
+
+button { font-family: inherit; }
+a      { font-family: inherit; }
+
+::selection { background: var(--gold-l); }
+
+/* Scrollbar */
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d0c8b8; border-radius: 2px; }
